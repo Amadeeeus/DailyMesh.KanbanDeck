@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/DailyMesh.KanbanDeck.Api/DailyMesh.KanbanDeck.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DailyMesh.KanbanDeck.TestsTemplate/DailyMesh.KanbanDeck.TestsTemplate.csproj" />
+  </Folder>
+</Solution>
