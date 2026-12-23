@@ -41,10 +41,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="Features\TemplateFeature\Constants\"/>
-        <Folder Include="Features\TemplateFeature\Domain\"/>
-        <Folder Include="Features\TemplateFeature\Entities\"/>
-        <Folder Include="Features\TemplateFeature\Infrastructure\"/>
         <Folder Include="Shared\Caching\"/>
         <Folder Include="Shared\Constants\"/>
         <Folder Include="Shared\Domain\"/>
