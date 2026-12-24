@@ -1,4 +1,6 @@
-﻿namespace DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Entities;
+﻿using DailyMesh.KanbanDeck.Api.Features.Columns.Shared.Entities;
+
+namespace DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Entities;
 
 /// <summary>
 /// Сущность доски
@@ -9,6 +11,9 @@ public sealed class BoardEntity
     /// Id доски
     /// </summary>
     public Guid Id { get; set; }
+    
+    public ICollection<ColumnEntity> Columns { get; private set; } 
+        = new List<ColumnEntity>();
     
     /// <summary>
     /// Id владельца доски

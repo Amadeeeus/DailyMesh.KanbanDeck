@@ -1,4 +1,7 @@
-﻿namespace DailyMesh.KanbanDeck.Api.Features.Columns.Shared.Entities;
+﻿using DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Entities;
+using DailyMesh.KanbanDeck.Api.Features.Cards.Shared.Entities;
+
+namespace DailyMesh.KanbanDeck.Api.Features.Columns.Shared.Entities;
 
 /// <summary>
 /// Сущность колонки
@@ -15,6 +18,11 @@ public sealed class ColumnEntity
     /// Id доски
     /// </summary>
     public Guid BoardId { get; set; }
+
+    public BoardEntity Board { get; set; } = null!;
+    
+    public ICollection<CardEntity> Cards { get; set; } 
+        = new List<CardEntity>();
     
     /// <summary>
     /// Название колонки

@@ -1,4 +1,5 @@
 ﻿using DailyMesh.KanbanDeck.Api.Features.Cards.Create.Entities.Enums;
+using DailyMesh.KanbanDeck.Api.Features.Columns.Shared.Entities;
 
 namespace DailyMesh.KanbanDeck.Api.Features.Cards.Shared.Entities;
 
@@ -16,7 +17,9 @@ public sealed class CardEntity
     /// Id колонки карточки
     /// </summary>
     public Guid ColumnId { get; init; }
-    
+
+    public ColumnEntity Column { get; private set; } = null!;
+
     /// <summary>
     /// Название карточки
     /// </summary>
