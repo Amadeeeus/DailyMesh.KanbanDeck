@@ -11,7 +11,7 @@ public class CreateColumnEndpoint(IColumnService service, ILogger<CreateColumnEn
     public override void Configure()
     {
         AllowAnonymous();
-        Roles("Administrators");
+        //TODO: после реализации авторизации раскоментировать Roles("Administrators");
         Permissions("products.create");
         Post("/api/v1/columns/create");
 

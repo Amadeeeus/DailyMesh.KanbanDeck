@@ -1,6 +1,5 @@
 ﻿using DailyMesh.KanbanDeck.Api.Features.Boards.Create.Entities;
 using DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Entities;
-using DailyMesh.KanbanDeck.Api.Features.Columns.Create.Entities;
 using FastEndpoints;
 
 namespace DailyMesh.KanbanDeck.Api.Features.Boards.Create;

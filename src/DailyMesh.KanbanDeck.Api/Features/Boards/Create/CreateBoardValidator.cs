@@ -15,11 +15,8 @@ public class CreateBoardValidator : Validator<CreateBoardRequest>
             .NotEmpty()
             .WithMessage("OwnerId cannot be empty");
         
-        RuleFor(x => x.IsArchived)
-            .NotNull();
-        
         RuleFor(x => x.CreatedAt)
-            .NotNull()
-            .WithMessage("CreatedAt cannot be null");
+            .NotEmpty()
+            .WithMessage("CreatedAt cannot be empty");
     }
 }
