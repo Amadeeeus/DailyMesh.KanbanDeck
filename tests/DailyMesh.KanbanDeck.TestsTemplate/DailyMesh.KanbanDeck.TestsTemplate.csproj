@@ -23,4 +23,8 @@
         <Using Include="Xunit"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\..\src\DailyMesh.KanbanDeck.Api\DailyMesh.KanbanDeck.Api.csproj" />
+    </ItemGroup>
+
 </Project>

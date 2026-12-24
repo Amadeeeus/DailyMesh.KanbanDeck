@@ -1,4 +1,6 @@
-﻿using DailyMesh.KanbanDeck.Api.Shared.Exceptions;
+﻿using DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Domain.Services.Implementations;
+using DailyMesh.KanbanDeck.Api.Features.Boards.Shared.Domain.Services.Interfaces;
+using DailyMesh.KanbanDeck.Api.Shared.Exceptions;
 using DailyMesh.KanbanDeck.Api.Shared.Infrastructure.Authentification;
 using DailyMesh.KanbanDeck.Api.Shared.Infrastructure.Cashing;
 using DailyMesh.KanbanDeck.Api.Shared.Infrastructure.Healthchecks;
@@ -32,7 +34,8 @@ public static class ServiceCollectionExtensions
         services.AddOutbox(configuration);
         services.AddExceptionHandler<GlobalExceptionHandler>();
         services.AddProblemDetails();
-
+        services.AddKanbanDependencies();
+        
         return services;
     }
 }

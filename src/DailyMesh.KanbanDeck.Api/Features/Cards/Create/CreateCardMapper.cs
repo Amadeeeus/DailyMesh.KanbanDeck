@@ -10,10 +10,10 @@ namespace DailyMesh.KanbanDeck.Api.Features.Cards.Create;
 public class CreateCardMapper : Mapper<CreateCardRequest,CreateCardResponse, CardEntity>
 {
     /// <summary>
-    /// 
+    /// Маппинг входного Dto в сущность карточки
     /// </summary>
-    /// <param name="request"></param>
-    /// <returns></returns>
+    /// <param name="request">входной Dto</param>
+    /// <returns>сущность карточки</returns>
     public override CardEntity ToEntity(CreateCardRequest request) => new()
     {
         Id = request.Id,
@@ -30,6 +30,11 @@ public class CreateCardMapper : Mapper<CreateCardRequest,CreateCardResponse, Car
         UpdatedAt = request.UpdatedAt
     };
 
+    /// <summary>
+    /// Маппинг ответа из бд в выходную Dto
+    /// </summary>
+    /// <param name="entity">Ответ из БД</param>
+    /// <returns>Выходная Dto</returns>
     public CreateCardResponse ToCreateCardResponse(CreateCardResponseEntity entity) =>
         new(entity.CardId);
 }
