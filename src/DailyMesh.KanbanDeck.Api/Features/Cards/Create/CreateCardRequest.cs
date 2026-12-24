@@ -28,6 +28,6 @@ public sealed record CreateCardRequest(
         DateTimeOffset? CompletedAt,
         bool IsArchived,
         DateTimeOffset? ArchivedAt,
-        DateTimeOffset? CreatedAt,
+        DateTimeOffset CreatedAt,
         DateTimeOffset? UpdatedAt
     );

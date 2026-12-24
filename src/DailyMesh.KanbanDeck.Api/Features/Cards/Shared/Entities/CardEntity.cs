@@ -63,7 +63,7 @@ public sealed class CardEntity
     /// <summary>
     /// Когда создана
     /// </summary>
-    public DateTimeOffset? CreatedAt { get; init; }
+    public DateTimeOffset CreatedAt { get; init; } = DateTimeOffset.UtcNow;
     
     /// <summary>
     /// Когда обновлена

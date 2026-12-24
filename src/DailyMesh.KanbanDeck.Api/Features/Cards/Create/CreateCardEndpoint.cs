@@ -11,14 +11,14 @@ public class CreateCardEndpoint(ICardService service, ILogger<CreateCardEndpoint
     public override void Configure()
     {
         AllowAnonymous();
-        Roles("Administrators");
-        Permissions("products.create");
-        Post("/api/template");
+        //TODO: после реализации авторизации раскоментировать Roles("Administrators");
+        //Permissions("products.create");
+        Post("/api/v1/cards/create");
 
         Summary(s =>
         {
-            s.Summary = "Creates a new template";
-            s.Description = "Creates a new template";
+            s.Summary = "Создание карточки Kanban";
+            s.Description = "Создание новой карточки Kanban";
             s.Responses[200] = "Успешная операция";
             s.Responses[201] = "Ресурс создан";
             s.Responses[400] = "Ошибка валидации";

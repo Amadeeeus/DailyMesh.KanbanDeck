@@ -19,6 +19,7 @@ public class CreateBoardValidator : Validator<CreateBoardRequest>
             .NotNull();
         
         RuleFor(x => x.CreatedAt)
-            .NotNull().WithMessage("CreatedAt cannot be null");
+            .NotNull()
+            .WithMessage("CreatedAt cannot be null");
     }
 }

@@ -4,7 +4,7 @@ using FastEndpoints;
 namespace DailyMesh.KanbanDeck.Api.Features.Columns.Create;
 
 /// <summary>
-/// Эндпоинт создания карточки Kanban
+/// Эндпоинт создания колонки в доске Kanban
 /// </summary>
 public class CreateColumnEndpoint(IColumnService service, ILogger<CreateColumnEndpoint> logger) : Endpoint<CreateColumnRequest, CreateColumnResponse, CreateColumnMapper>
 {
@@ -13,7 +13,7 @@ public class CreateColumnEndpoint(IColumnService service, ILogger<CreateColumnEn
         AllowAnonymous();
         Roles("Administrators");
         Permissions("products.create");
-        Post("/api/template");
+        Post("/api/v1/columns/create");
 
         Summary(s =>
         {
@@ -30,7 +30,7 @@ public class CreateColumnEndpoint(IColumnService service, ILogger<CreateColumnEn
     /// <summary>
     /// Создание карточки Kanban
     /// </summary>
-    /// <param name="request">Входной запрос создания(Заполненная карточка)</param>
+    /// <param name="request">Входной запрос создания колонки в доске</param>
     /// <param name="ct">Токен отмены операции</param>
     /// <returns></returns>
     public override async Task HandleAsync(CreateColumnRequest request, CancellationToken ct)
